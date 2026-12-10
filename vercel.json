@@ -1,5 +1,6 @@
 {
   "$schema": "https://vercel.sh",
+  "framework": null,
   "buildCommand": "bash deploy.sh",
   "outputDirectory": "dist",
   "installCommand": "echo 'Skipping default install'"
