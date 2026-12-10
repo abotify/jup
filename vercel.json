@@ -1,6 +1,6 @@
-
 {
-  "buildCommand": "jupyter lite build --contents content --output-dir dist",
+  "$schema": "https://vercel.sh",
+  "buildCommand": "bash deploy.sh",
   "outputDirectory": "dist",
-  "framework": null
+  "installCommand": "echo 'Skipping default install'"
 }
