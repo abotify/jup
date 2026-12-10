@@ -1,0 +1,6 @@
+
+{
+  "buildCommand": "jupyter lite build --contents content --output-dir dist",
+  "outputDirectory": "dist",
+  "framework": null
+}
